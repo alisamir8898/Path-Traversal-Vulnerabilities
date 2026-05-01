@@ -80,11 +80,11 @@ The project demonstrates real-world exploitation techniques, bypass methods, and
 **PenTester:** Ali Samir Ali Shalaby  
 (Cybersecurity Engineer | Penetration Tester | Web & Network Security | TryHackMe Red Team Path)
 
-- **Email:** Ali Samir  
+- **Email:** alisamir14532@gmail.com  
 - **GitHub:** https://github.com/alisamir8898  
 - **Platform:** PortSwigger  
 - **Location:** Qwesna, Menofia, Egypt  
-- **Date:** March 2026  
+- **Date:** May 2026  
 
 ---
 
